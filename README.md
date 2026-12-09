@@ -1,12 +1,12 @@
 # Mercadinho Aurora
 
-Pipeline de vendas de uma rede de minimercados e o painel que lê esse dado.
 Sales pipeline for a mini-market chain, and the dashboard that reads it.
+Pipeline de vendas de uma rede de minimercados e o painel que lê esse dado.
 
-![Painel de vendas do Mercadinho Aurora. O recorte é o primeiro semestre de 2026, com receita líquida, cupons, ticket médio, unidades, série semanal, categorias, lojas e ranking de produtos. / Mercadinho Aurora sales dashboard for the first half of 2026: net revenue, tickets, average ticket, units, a weekly series, categories, stores and a product ranking.](docs/screenshot.png)
+![Mercadinho Aurora sales dashboard for the first half of 2026: net revenue, tickets, average ticket, units, a weekly series, categories, stores and a product ranking. / Painel de vendas do Mercadinho Aurora. O recorte é o primeiro semestre de 2026, com receita líquida, cupons, ticket médio, unidades, série semanal, categorias, lojas e ranking de produtos.](docs/screenshot.png)
 
-A figura acima é o painel depois de um `python -m aurora.pipeline` com a semente 42. A série do gráfico está em semanas, de segunda a domingo. A última semana termina em 30 de junho e por isso a linha cai na ponta.
 The figure above is the dashboard after `python -m aurora.pipeline` with seed 42. The chart is weekly, Monday to Sunday. The last week ends on 30 June, so the line drops at the right edge.
+A figura acima é o painel depois de um `python -m aurora.pipeline` com a semente 42. A série do gráfico está em semanas, de segunda a domingo. A última semana termina em 30 de junho e por isso a linha cai na ponta.
 
 ## English
 
